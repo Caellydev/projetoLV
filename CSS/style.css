@@ -1,0 +1,38 @@
+html
+{
+    margin: 8px;
+}
+body
+{
+    border: 3px solid grey;
+    margin: 20px;
+}
+h1
+{
+    color: blueviolet;
+    padding: 20px;
+}
+h2
+{
+    padding: 10px;
+    margin: 10px;
+}
+p
+{
+    color: darkgrey;
+    padding: 10px;
+    margin: 10px;
+}
+span
+{
+    padding: 10px;
+
+}
+.aiphome
+{
+    border: 3px solid purple;
+    margin-left: 20px;
+    margin-top: 0 auto;
+    width: 300px;
+
+}
